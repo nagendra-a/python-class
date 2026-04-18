@@ -21,7 +21,8 @@ import numpy as np
 # print(array_2D[0:2,1:3])
 
 
-arr = np.array([1,2,4,5,7],dtype='S')
-print(arr)
-print(arr.dtype)
+# arr = np.array([1,2,4,5,7],dtype='S')
+# print(arr)
+# print(arr.dtype)
 
+066620
